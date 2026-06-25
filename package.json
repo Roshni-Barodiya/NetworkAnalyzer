@@ -1,0 +1,14 @@
+{
+  "name": "netsentinel",
+  "version": "1.0.0",
+  "description": "NetSentinel - Real-time Network Traffic Analyzer",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "start:backend": "npm run dev --prefix backend",
+    "start:frontend": "npm run dev --prefix frontend",
+    "start:sniffer": "cd sniffer && python3 sniffer.py --demo",
+    "seed": "node database/seed.js",
+    "simulate": "python3 scripts/simulate_attack.py --type all"
+  }
+}
